@@ -1,11 +1,40 @@
 # Real-Time Trade Clearing & Analytics Engine
 
+## Environment Configuration (quick reference)
+
+Set these environment variables (via .env or your shell) before running locally or with Docker Compose.
+
+# Node.js Application
+NODE_ENV=production
+PORT=3000
+
+# MySQL Database Configuration
+MYSQL_HOST=mysql
+MYSQL_PORT=3306
+MYSQL_USER=root
+MYSQL_PASSWORD=rootpassword
+MYSQL_DATABASE=twocents_db
+MYSQL_ROOT_PASSWORD=rootpassword
+
+# Redis Configuration
+REDIS_HOST=redis
+REDIS_PORT=6379
+
+# Port Mappings (Host Machine)
+HOST_APP_PORT=3000
+HOST_MYSQL_PORT=3307
+HOST_REDIS_PORT=6379
+HOST_NGINX_PORT=80
+
+Tip: Outside Docker, set MYSQL_HOST=localhost and REDIS_HOST=localhost; use HOST_MYSQL_PORT and HOST_REDIS_PORT if not using default ports.
+
 **Candidate:** Suryansh Singh P  
 **Time Taken:** 20 hours  
 **Repository:** valura-backend-assignment-suryansh-singh-p  
 **Submission Date:** November 5, 2025
 
 ---
+
 
 ## 📋 Table of Contents
 
